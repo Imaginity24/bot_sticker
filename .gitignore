@@ -1,0 +1,10 @@
+node_modules/
+.runtime/
+auth_info/
+*auth*
+*session*
+.env
+config_tiktok.json
+config_stickers.json
+tmp/
+*.log
